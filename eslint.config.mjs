@@ -13,6 +13,14 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
   ]),
+  {
+    rules: {
+      // Allow inline styles for dynamic values (SVG animations, calculated widths)
+      "react/style-prop-object": "warn",
+      // Allow deprecated Tailwind class names (supporting both v3 and v4)
+      "tailwindcss/classnames-order": "off",
+    },
+  },
 ]);
 
 export default eslintConfig;
